@@ -1,0 +1,15 @@
+# Системні файли macOS та Windows
+.DS_Store
+Thumbs.db
+
+# Налаштування редакторів (VS Code, WebStorm)
+.vscode/
+.idea/
+
+# Папки залежностей Node (якщо з'являться)
+node_modules/
+dist/
+.cache/
+
+# Лог-файли
+*.log
